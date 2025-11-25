@@ -1,0 +1,8 @@
+# Core Dependencies
+PyQt6>=6.4.0
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
+psutil>=5.9.0
+pyautogui>=0.9.50
+requests>=2.28.0
+pyjokes>=0.8.3

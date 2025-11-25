@@ -1,0 +1,40 @@
+{
+    "app_name": "NOVA AI Assistant",
+    "version": "1.0.0",
+    "settings": {
+        "theme": "dark",
+        "hotkey_show": "Ctrl+Alt+N",
+        "hotkey_mic": "Ctrl+Alt+Space",
+        "start_minimized": false,
+        "voice_speed": 175,
+        "voice_volume": 0.9,
+        "default_browser": "default"
+    },
+    "custom_commands": {
+        "greeting": "Hello! How can I assist you today?",
+        "unknown_command": "I'm not sure how to help with that.",
+        "exit_message": "Goodbye! Have a great day!"
+    },
+    "applications": {
+        "browser": "default",
+        "terminal": "cmd.exe",
+        "file_manager": "explorer.exe",
+        "text_editor": "notepad.exe"
+    },
+    "shortcuts": {
+        "screenshot": "Win+Shift+S",
+        "volume_up": "Ctrl+Alt+Up",
+        "volume_down": "Ctrl+Alt+Down",
+        "mute": "Ctrl+Alt+M"
+    },
+    "api_keys": {
+        "openweathermap": "YOUR_API_KEY_HERE",
+        "wolframalpha": "YOUR_API_KEY_HERE"
+    },
+    "plugins": [
+        "weather",
+        "calculator",
+        "reminder",
+        "news"
+    ]
+}
